@@ -16,6 +16,13 @@ export default defineNuxtConfig({
     strict: true,
   },
 
+  runtimeConfig: {
+    public: {
+      supabaseUrl: process.env.SUPABASE_URL,
+      supabasePublishableKey: process.env.SUPABASE_KEY,
+    },
+  },
+
   modules: ['@nuxt/eslint', '@nuxt/ui', '@pinia/nuxt', '@vueuse/nuxt'],
 
   css: ['@/assets/style/main.css'],
